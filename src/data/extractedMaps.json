@@ -1,0 +1,953 @@
+{
+  "districtBn": {
+    "Bagerhat": "বাগেরহাট",
+    "Bandarban": "বান্দরবান",
+    "Barguna": "বরগুনা",
+    "Barisal": "বরিশাল",
+    "Bhola": "ভোলা",
+    "Bogra": "বগুড়া",
+    "Brahamanbaria": "ব্রাহ্মণবাড়িয়া",
+    "Chandpur": "চাঁদপুর",
+    "Chittagong": "চট্টগ্রাম",
+    "Chuadanga": "চুয়াডাঙ্গা",
+    "Comilla": "কুমিল্লা",
+    "Cox's Bazar": "কক্সবাজার",
+    "Dhaka": "ঢাকা",
+    "Dinajpur": "দিনাজপুর",
+    "Faridpur": "ফরিদপুর",
+    "Feni": "ফেনী",
+    "Gaibandha": "গাইবান্ধা",
+    "Gazipur": "গাজীপুর",
+    "Gopalganj": "গোপালগঞ্জ",
+    "Habiganj": "হবিগঞ্জ",
+    "Jamalpur": "জামালপুর",
+    "Jessore": "যশোর",
+    "Jhalokati": "ঝালকাঠি",
+    "Jhenaidah": "ঝিনাইদহ",
+    "Joypurhat": "জয়পুরহাট",
+    "Khagrachhari": "খাগড়াছড়ি",
+    "Khulna": "খুলনা",
+    "Kishoreganj": "কিশোরগঞ্জ",
+    "Kurigram": "কুড়িগ্রাম",
+    "Kushtia": "কুষ্টিয়া",
+    "Lakshmipur": "লক্ষ্মীপুর",
+    "Lalmonirhat": "লালমনিরহাট",
+    "Madaripur": "মাদারীপুর",
+    "Magura": "মাগুরা",
+    "Manikganj": "মানিকগঞ্জ",
+    "Maulvibazar": "মৌলভীবাজার",
+    "Meherpur": "মেহেরপুর",
+    "Munshiganj": "মুন্সিগঞ্জ",
+    "Mymensingh": "ময়মনসিংহ",
+    "Naogaon": "নওগাঁ",
+    "Narail": "নড়াইল",
+    "Narayanganj": "নারায়ণগঞ্জ",
+    "Narsingdi": "নরসিংদী",
+    "Natore": "নাটোর",
+    "Nawabganj": "চাঁপাইনবাবগঞ্জ",
+    "Netrakona": "নেত্রকোণা",
+    "Nilphamari": "নীলফামারী",
+    "Noakhali": "নোয়াখালী",
+    "Pabna": "পাবনা",
+    "Panchagarh": "পঞ্চগড়",
+    "Patuakhali": "পটুয়াখালী",
+    "Pirojpur": "পিরোজপুর",
+    "Rajbari": "রাজবাড়ী",
+    "Rajshahi": "রাজশাহী",
+    "Rangamati": "রাঙামাটি",
+    "Rangpur": "রংপুর",
+    "Satkhira": "সাতক্ষীরা",
+    "Shariatpur": "শরীয়তপুর",
+    "Sherpur": "শেরপুর",
+    "Sirajganj": "সিরাজগঞ্জ",
+    "Sunamganj": "সুনামগঞ্জ",
+    "Sylhet": "সিলেট",
+    "Tangail": "টাঙ্গাইল",
+    "Thakurgaon": "ঠাকুরগাঁও"
+  },
+  "locationEn": {
+    "বাগেরহাট": "Bagerhat",
+    "বান্দরবান": "Bandarban",
+    "বরগুনা": "Barguna",
+    "বরিশাল": "Barisal",
+    "ভোলা": "Bhola",
+    "বগুড়া": "Bogra",
+    "ব্রাহ্মণবাড়িয়া": "Brahamanbaria",
+    "চাঁদপুর": "Chandpur",
+    "চট্টগ্রাম": "Chittagong",
+    "চুয়াডাঙ্গা": "Chuadanga",
+    "কুমিল্লা": "Comilla",
+    "কক্সবাজার": "Cox's Bazar",
+    "ঢাকা": "Dhaka",
+    "দিনাজপুর": "Dinajpur",
+    "ফরিদপুর": "Faridpur",
+    "ফেনী": "Feni",
+    "গাইবান্ধা": "Gaibandha",
+    "গাজীপুর": "Gazipur",
+    "গোপালগঞ্জ": "Gopalganj",
+    "হবিগঞ্জ": "Habiganj",
+    "জামালপুর": "Jamalpur",
+    "যশোর": "Jessore",
+    "ঝালকাঠি": "Jhalokati",
+    "ঝিনাইদহ": "Jhenaidah",
+    "জয়পুরহাট": "Joypurhat",
+    "খাগড়াছড়ি": "Khagrachhari",
+    "খুলনা": "Khulna",
+    "কিশোরগঞ্জ": "Kishoreganj",
+    "কুড়িগ্রাম": "Kurigram",
+    "কুষ্টিয়া": "Kushtia",
+    "লক্ষ্মীপুর": "Lakshmipur",
+    "লালমনিরহাট": "Lalmonirhat",
+    "মাদারীপুর": "Madaripur",
+    "মাগুরা": "Magura",
+    "মানিকগঞ্জ": "Manikganj",
+    "মৌলভীবাজার": "Maulvibazar",
+    "মেহেরপুর": "Meherpur",
+    "মুন্সিগঞ্জ": "Munshiganj",
+    "ময়মনসিংহ": "Mymensingh",
+    "নওগাঁ": "Naogaon",
+    "নড়াইল": "Narail",
+    "নারায়ণগঞ্জ": "Narayanganj",
+    "নরসিংদী": "Narsingdi",
+    "নাটোর": "Natore",
+    "চাঁপাইনবাবগঞ্জ": "Nawabganj",
+    "নেত্রকোণা": "Netrakona",
+    "নীলফামারী": "Nilphamari",
+    "নোয়াখালী": "Noakhali",
+    "পাবনা": "Pabna",
+    "পঞ্চগড়": "Panchagarh",
+    "পটুয়াখালী": "Patuakhali",
+    "পিরোজপুর": "Pirojpur",
+    "রাজবাড়ী": "Rajbari",
+    "রাজশাহী": "Rajshahi",
+    "রাঙামাটি": "Rangamati",
+    "রংপুর": "Rangpur",
+    "সাতক্ষীরা": "Satkhira",
+    "শরীয়তপুর": "Shariatpur",
+    "শেরপুর": "Sherpur",
+    "সিরাজগঞ্জ": "Sirajganj",
+    "সুনামগঞ্জ": "Sunamganj",
+    "সিলেট": "Sylhet",
+    "টাঙ্গাইল": "Tangail",
+    "ঠাকুরগাঁও": "Thakurgaon",
+    "রুমা": "Ruma",
+    "লামা": "Lama",
+    "আলীকদম": "Alikadam",
+    "বান্দরবান সদর": "Bandarban Sadar",
+    "থানচি": "Thanchi",
+    "রোয়াংছড়ি": "Rowangchhari",
+    "নাইক্ষ্যংছড়ি": "Naikhongchhari",
+    "বোরহানউদ্দিন": "Borhanuddin",
+    "দৌলতখান": "Daulatkhan",
+    "ভোলা সদর": "Bhola Sadar",
+    "লালমোহন": "Lalmohan",
+    "তজুমদ্দিন": "Tazumuddin",
+    "চরফ্যাশন": "Char Fasson",
+    "মনপুরা": "Manpura",
+    "রামু": "Ramu",
+    "চকরিয়া": "Chakaria",
+    "টেকনাফ": "Teknaf",
+    "কক্সবাজার সদর": "Cox's Bazar Sadar",
+    "মহেশখালী": "Maheshkhali",
+    "পেকুয়া": "Pekua",
+    "কুতুবদিয়া": "Kutubdia",
+    "উখিয়া": "Ukhia",
+    "পলাশবাড়ী": "Palashbari",
+    "সুন্দরগঞ্জ": "Sundarganj",
+    "সাঘাটা": "Saghata",
+    "ফুলছড়ি": "Phulchhari",
+    "গোবিন্দগঞ্জ": "Gobindaganj",
+    "গাইবান্ধা সদর": "Gaibandha Sadar",
+    "সাদুল্লাপুর": "Sadullapur",
+    "মাদারগঞ্জ": "Madarganj",
+    "বকশীগঞ্জ": "Baksiganj",
+    "সরিষাবাড়ী": "Sarishabari",
+    "ইসলামপুর": "Islampur",
+    "মেলান্দহ": "Melandaha",
+    "দেওয়ানগঞ্জ": "Dewanganj",
+    "জামালপুর সদর": "Jamalpur Sadar",
+    "নাগেশ্বরী": "Nageshwari",
+    "রাজারহাট": "Rajarhat",
+    "চিলমারী": "Chilmari",
+    "ভূরুঙ্গামারী": "Bhurungamari",
+    "ফুলবাড়ী": "Phulbari",
+    "রৌমারী": "Raomari",
+    "চর রাজিবপুর": "Char Rajibpur",
+    "কুড়িগ্রাম সদর": "Kurigram Sadar",
+    "উলিপুর": "Ulipur",
+    "আশাশুনি": "Assasuni",
+    "দেবহাটা": "Debhata",
+    "শ্যামনগর": "Shyamnagar",
+    "কালীগঞ্জ": "Kaliganj",
+    "কলারোয়া": "Kalaroa",
+    "সাতক্ষীরা সদর": "Satkhira Sadar",
+    "তালা": "Tala",
+    "শাল্লা": "Shalla",
+    "বিশ্বম্ভরপুর": "Bishwamvarpur",
+    "ধর্মপাশা": "Dharampasha",
+    "দিরাই": "Derai",
+    "জামালগঞ্জ": "Jamalganj",
+    "সুনামগঞ্জ সদর": "Sunamganj Sadar",
+    "দোয়ারাবাজার": "Dowarabazar",
+    "তাহিরপুর": "Tahirpur",
+    "জগন্নাথপুর": "Jagannathpur",
+    "দক্ষিণ সুনামগঞ্জ": "Dakshin Sunamganj",
+    "ছাতক": "Chhatak",
+    "বটিয়াঘাটা": "Batiaghata",
+    "দাকোপ": "Dacope",
+    "দিঘলিয়া": "Dighalia",
+    "ডুমুরিয়া": "Dumuria",
+    "কয়রা": "Koyra",
+    "পাইকগাছা": "Paikgachha",
+    "ফুলতলা": "Phultala",
+    "রূপসা": "Rupsha",
+    "তেরখাদা": "Terokhada",
+    "খুলনা সিটি কর্পোরেশন": "Khulna City Corporation",
+    "বালাগঞ্জ": "Balaganj",
+    "বিয়ানীবাজার": "Beanibazar",
+    "বিশ্বনাথ": "Bishwanath",
+    "কোম্পানীগঞ্জ": "Companiganj",
+    "দক্ষিণ সুরমা": "Dakshin Surma",
+    "ফেঞ্চুগঞ্জ": "Fenchuganj",
+    "গোলাপগঞ্জ": "Golapganj",
+    "গোয়াইনঘাট": "Gowainghat",
+    "জৈন্তাপুর": "Jaintiapur",
+    "কানাইঘাট": "Kanaighat",
+    "সিলেট সদর": "Sylhet Sadar",
+    "জকিগঞ্জ": "Zakiganj",
+    "সিলেট সিটি কর্পোরেশন": "Sylhet City Corporation",
+    "আত্রাই": "Atrai",
+    "বদলগাছী": "Badalgachhi",
+    "ধামইরহাট": "Dhamoirhat",
+    "মহাদেবপুর": "Mahadebpur",
+    "মান্দা": "Manda",
+    "নওগাঁ সদর": "Naogaon Sadar",
+    "নিয়ামতপুর": "Niamatpur",
+    "পত্নীতলা": "Patnitala",
+    "পোরশা": "Porsha",
+    "রানীনগর": "Raninagar",
+    "সাপাহার": "Sapahar",
+    "ঢাকা উত্তর সিটি কর্পোরেশন": "Dhaka North City Corporation",
+    "ঢাকা দক্ষিণ সিটি কর্পোরেশন": "Dhaka South City Corporation",
+    "সাভার": "Savar",
+    "কেরানীগঞ্জ": "Keraniganj",
+    "ধামরাই": "Dhamrai",
+    "চট্টগ্রাম সিটি কর্পোরেশন": "Chattogram City Corporation",
+    "সীতাকুণ্ড": "Sitakunda",
+    "মিরসরাই": "Mirsharai",
+    "পটিয়া": "Patiya",
+    "হাটহাজারী": "Hathazari",
+    "গাজীপুর সিটি কর্পোরেশন": "Gazipur City Corporation",
+    "কালিয়াকৈর": "Kaliakair",
+    "কাপাসিয়া": "Kapasia",
+    "শ্রীপুর": "Sreepur",
+    "নারায়ণগঞ্জ সিটি কর্পোরেশন": "Narayanganj City Corporation",
+    "সোনারগাঁও": "Sonargaon",
+    "রূপগঞ্জ": "Rupganj",
+    "আড়াইহাজার": "Araihazar",
+    "রাজশাহী সিটি কর্পোরেশন": "Rajshahi City Corporation",
+    "পবা": "Paba",
+    "গোদাগাড়ী": "Godagari",
+    "বাঘা": "Bagha",
+    "কুমিল্লা সিটি কর্পোরেশন": "Cumilla City Corporation",
+    "দাউদকান্দি": "Daudkandi",
+    "চৌদ্দগ্রাম": "Chauddagram",
+    "লাকসাম": "Laksam",
+    "বরিশাল সিটি কর্পোরেশন": "Barishal City Corporation",
+    "বাকেরগঞ্জ": "Bakerganj",
+    "বানারীপাড়া": "Banaripara",
+    "উজিরপুর": "Wazirpur",
+    "রংপুর সিটি কর্পোরেশন": "Rangpur City Corporation",
+    "বদরগঞ্জ": "Badarganj",
+    "মিঠাপুকুর": "Mithapukur",
+    "পীরগঞ্জ": "Pirganj",
+    "ময়মনসিংহ সিটি কর্পোরেশন": "Mymensingh City Corporation",
+    "ত্রিশাল": "Trishal",
+    "ভালুকা": "Bhaluka",
+    "মুক্তাগাছা": "Muktagachha",
+    "সদর": "Sadar",
+    "চরভাটা": "Charbhata",
+    "উত্তর": "Uttar",
+    "দক্ষিণ": "Dakshin",
+    "পূর্ব": "Purba",
+    "পশ্চিম": "Paschim",
+    "রায়পুর": "Raipur",
+    "মধ্যনগর": "Madhyanagar",
+    "হাতিয়া": "Hatiya",
+    "বেতকান্দি": "Betkandi",
+    "কালিকাপুর": "Kalikapur",
+    "সুলতানপুর": "Sultanpur",
+    "নারায়ণপুর": "Narayanpur",
+    "জয়নগর": "Joynagar",
+    "রানীগঞ্জ": "Raniganj",
+    "চরপাড়া": "Charpara",
+    "নয়াপাড়া": "Nayapara",
+    "বটতলা": "Bottola",
+    "পূর্বপাড়া": "Purbapara",
+    "শিমুলতলী": "Shimultali",
+    "কাশিপুর": "Kashipur",
+    "রামনগর": "Ramnagar",
+    "হরিপুর": "Haripur",
+    "দক্ষিণপাড়া": "Dakshinpara",
+    "মধুপুর": "Madhupur",
+    "বকুলতলা": "Bakultala",
+    "নতুনহাট": "Natunhat",
+    "আমতলী": "Amtali",
+    "কদমতলা": "Kadamtala",
+    "তালতলা": "Taltala",
+    "বাঁশবাড়িয়া": "Banshbaria",
+    "গ্রাম": "Village",
+    "শাহজালাল উপশহর উদ্যান": "Shahjalal Upashahar Park"
+  },
+  "textBn": {
+    "Walton Hi-Tech Industries": "ওয়ালটন হাই-টেক ইন্ডাস্ট্রিজ",
+    "Grameenphone Ltd": "গ্রামীণফোন লিমিটেড",
+    "bKash Limited": "বিকাশ লিমিটেড",
+    "Square Pharmaceuticals": "স্কয়ার ফার্মাসিউটিক্যালস",
+    "Electronics & Technology": "ইলেকট্রনিক্স ও প্রযুক্তি",
+    "Telecommunications": "টেলিযোগাযোগ",
+    "Mobile Financial Services": "মোবাইল ফিন্যান্সিয়াল সার্ভিসেস",
+    "Pharmaceuticals & Healthcare": "ফার্মাসিউটিক্যালস ও স্বাস্থ্যসেবা",
+    "Corporate Sponsor": "কর্পোরেট স্পনসর",
+    "Corporate & Industrial": "কর্পোরেট ও শিল্প",
+    "Supporting greening and climate-resilient afforestation across remote river islands and coastal areas.": "দুর্গম চরাঞ্চল ও উপকূলীয় এলাকায় সবুজায়ন ও জলবায়ু সহনশীল বনায়নে সহায়তা করছে।",
+    "Funding wetland and urban tree plantation drives aimed at reducing carbon emissions.": "কার্বন নিঃসরণ কমাতে হাওর ও নগর বনায়ন কার্যক্রমে অর্থায়ন করছে।",
+    "Financing coastal embankment protection through palm, coconut, and jhao tree plantations.": "তাল, নারকেল ও ঝাউগাছ রোপণের মাধ্যমে উপকূলীয় বাঁধ সুরক্ষায় অর্থায়ন করছে।",
+    "Preserving medicinal tree species and supporting rural school plantation programs.": "ভেষজ উদ্ভিদ সংরক্ষণ এবং গ্রামীণ বিদ্যালয়গুলোতে বৃক্ষরোপণ কর্মসূচিতে সহায়তা করছে।",
+    "Md. Rafiqul Islam": "মো. রফিকুল ইসলাম",
+    "Sumaiya Akter": "সুমাইয়া আক্তার",
+    "Abdul Karim": "আব্দুল করিম",
+    "Nasrin Sultana": "নাসরিন সুলতানা",
+    "Tanvir Ahmed": "তানভীর আহমেদ",
+    "Local Union Parishad": "স্থানীয় ইউনিয়ন পরিষদ",
+    "Upazila Forest Office": "উপজেলা বন অফিস",
+    "Local Govt. Primary School": "স্থানীয় সরকারি প্রাথমিক বিদ্যালয়",
+    "Ward Councillor Office": "ওয়ার্ড কাউন্সিলর কার্যালয়",
+    "Raniganj Union Parishad & Youth Volunteers": "রানীগঞ্জ ইউনিয়ন পরিষদ ও যুব স্বেচ্ছাসেবক",
+    "Haor Environment Conservation Committee": "হাওর পরিবেশ সংরক্ষণ কমিটি",
+    "Coastal Afforestation Volunteers": "উপকূলীয় বনায়ন স্বেচ্ছাসেবক দল",
+    "Walton CSR Representative, UP Chairman, Headmaster of Charpara Primary School & 25 Local Volunteers": "ওয়ালটন সিএসআর প্রতিনিধি, ইউপি চেয়ারম্যান, চরপাড়া প্রাথমিক বিদ্যালয়ের প্রধান শিক্ষক ও ২৫ জন স্থানীয় স্বেচ্ছাসেবক",
+    "Upazila Forestry Officer, Walton Regional Team, Embankment Protection Committee & Local Residents": "উপজেলা বন কর্মকর্তা, ওয়ালটন আঞ্চলিক টিম, বাঁধ সুরক্ষা কমিটি ও স্থানীয় বাসিন্দাবৃন্দ",
+    "Grameenphone ESG Team, Haor Conservation Leaders, Local Fishermen Cooperative & Youth Volunteers": "গ্রামীণফোন ইএসজি টিম, হাওর সংরক্ষণ নেতৃবৃন্দ, স্থানীয় মৎস্যজীবী সমবায় ও যুব স্বেচ্ছাসেবক",
+    "Ward 12 Councillor, Grameenphone Sylhet Regional Head, School Students & Green Sylhet Volunteers": "১২ নং ওয়ার্ড কাউন্সিলর, গ্রামীণফোন সিলেট আঞ্চলিক প্রধান, স্কুল শিক্ষার্থী ও গ্রিন সিলেট স্বেচ্ছাসেবক দল",
+    "bKash CSR Delegation, Teknaf Upazila Administration, Red Crescent Youth & Local Community Members": "বিকাশ সিএসআর প্রতিনিধি দল, টেকনাফ উপজেলা প্রশাসন, রেড ক্রিসেন্ট যুব দল ও স্থানীয় জনগণ",
+    "Square Pharma Sustainability Team, School Managing Committee, Teachers, Parents & 60 Students": "স্কয়ার ফার্মা সাসটেইনেবিলিটি টিম, স্কুল ম্যানেজিং কমিটি, শিক্ষক, অভিভাবক ও ৬০ জন শিক্ষার্থী",
+    "Sponsor Representative, Local Union Parishad Members, Field Coordinator & Community Volunteers": "স্পনসর প্রতিনিধি, স্থানীয় ইউনিয়ন পরিষদ সদস্যবৃন্দ, মাঠ সমন্বয়কারী ও কমিউনিটি স্বেচ্ছাসেবক",
+    "Planted 500 fruit and medicinal saplings (Mango, Jamun, Litchi, Neem, Arjun) funded by Walton to prevent riverbank erosion and support char families.": "নদীভাঙন রোধ ও চরাঞ্চলের মানুষের সহায়তায় ওয়ালটনের অর্থায়নে ৫০০টি ফলজ ও ভেষজ চারা (আম, জাম, লিচু, নিম, অর্জুন) রোপণ করা হয়েছে।",
+    "Planted 800 salinity-tolerant saplings in Shyamnagar to strengthen the coastal green belt.": "উপকূলীয় সবুজ বেষ্টনী শক্তিশালী করতে শ্যামনগরে ৮০০টি লবণাক্ততা-সহনশীল গাছের চারা রোপণ করা হয়েছে।",
+    "Planted 1,200 Hijol and Koroch trees to protect wetland ecosystems and biodiversity in the haor basin.": "হাওর অঞ্চলের জলাভূমি ও জীববৈচিত্র্য রক্ষায় ১,২০০টি হিজল ও করচ গাছ রোপণ করা হয়েছে।",
+    "Roadside and school campus fruit and shade tree plantation completed under the urban greening program.": "নগর সবুজায়ন কর্মসূচির আওতায় সড়ক ও বিদ্যালয় প্রাঙ্গণে ফলজ ও ছায়াদানকারী বৃক্ষরোপণ সম্পন্ন হয়েছে।",
+    "Planted 1,000 trees to build a cyclone-resilient coastal green shield along Teknaf.": "টেকনাফ উপকূলে ঘূর্ণিঝড়-সহনশীল সবুজ বেষ্টনী গড়ে তুলতে ১,০০০টি গাছ লাগানো হয়েছে।",
+    "Created a fruit and medicinal orchard (Mango, Jamun, Litchi, Neem, Amloki, Haritaki) paired with student care teams.": "শিক্ষার্থীদের পরিচর্যা দলের অংশগ্রহণে বিদ্যালয় প্রাঙ্গণে ফলজ ও ভেষজ বাগান (আম, জাম, লিচু, নিম, আমলকি, হরিতকি) গড়ে তোলা হয়েছে।",
+    "All saplings planted with organic compost, protective bamboo fencing, and first round of watering completed in presence of guests and volunteers.": "উপস্থিত অতিথি ও স্বেচ্ছাসেবকদের সাথে জৈব সার ও বাঁশের খাঁচা (ফেন্সিং) দিয়ে সবগুলো চারা রোপণ ও প্রথম দফা পানি সেচ সম্পন্ন করা হয়েছে।",
+    "15-day field check: Saplings have rooted firmly in the soil; fresh green shoots and new leaves sprouted. Weeding and regular watering completed.": "১৫ দিন পর পরিদর্শন: চারাগুলো মাটিতে ভালোভাবে শিকড় ধরেছে এবং আম, জাম ও লিচু গাছে নতুন কচি পাতা গজিয়েছে। আগাছা পরিষ্কার ও নিয়মিত পানি সেচ দেওয়া হয়েছে।",
+    "30-day growth inspection: Surviving saplings show 6–10 inches of healthy stem growth, strong foliage, and intact bamboo guards.": "৩০ দিন পর গ্রোথ পরিদর্শন: জীবিত চারাগুলোতে ৬–১০ ইঞ্চি নতুন বৃদ্ধি, সতেজ ডালপালা এবং অক্ষত বাঁশের বেড়া নিশ্চিত করা হয়েছে।",
+    "All 500 Mango, Jamun, Litchi, Neem, and Arjun saplings planted with organic compost, bamboo fencing, and initial watering.": "প্রথম দিনে জৈব সার ও বাঁশের বেড়া সহ ৫০০টি আম, জাম, লিচু, নিম ও অর্জুন চারা রোপণ এবং প্রাথমিক পানি সেচ সম্পন্ন হয়েছে।",
+    "15-day inspection: 486 saplings are rooted and sprouting new leaves. 14 saplings near the sandbank needed extra mulching and watering.": "১৫ দিন পর পরিদর্শন: ৪৮৬টি চারা সতেজভাবে শিকড় ধরেছে এবং নতুন পাতা ছেড়েছে। বালুচরের পাশের ১৪টি চারায় বাড়তি মালচিং ও সেচ দেওয়া হয়েছে।",
+    "30-day growth inspection: 470 saplings (94%) are thriving with 7–9 inches of new stem growth and healthy green canopy.": "৩০ দিন পর গ্রোথ রিপোর্ট: ৪৭০টি গাছ (৯৪%) ৭–৯ ইঞ্চি নতুন উচ্চতা ও সতেজ সবুজ পাতাসহ চমৎকারভাবে বেড়ে উঠছে।",
+    "800 salinity-tolerant saplings planted along the coastal embankment with protective stakes and soil conditioning.": "প্রথম দিনে উপকূলীয় বাঁধ বরাবর খুঁটি ও মাটি পরিচর্যাসহ ৮০০টি লবণাক্ততা-সহনশীল চারা রোপণ করা হয়েছে।",
+    "15-day check: 760 saplings established strong roots despite coastal wind; freshwater irrigation applied.": "১৫ দিন পর পরিদর্শন: উপকূলীয় বাতাস সত্ত্বেও ৭৬০টি চারা শক্ত শিকড় ধরেছে; মিষ্টি পানির সেচ দেওয়া হয়েছে।",
+    "30-day check: 728 saplings (91%) healthy with new shoots; embankment soil binding visibly improved.": "৩০ দিন পর পরিদর্শন: ৭২৮টি চারা (৯১%) নতুন ডালপালাসহ সতেজ রয়েছে এবং বাঁধের মাটি ক্ষয়রোধ শুরু হয়েছে।",
+    "1,200 wetland-adapted Hijol, Koroch, Arjun, and Jamun saplings planted across the haor kanda.": "প্রথম দিনে হাওরের কান্দায় জলাভূমি-সহনশীল ১,২০০টি হিজল, করচ, অর্জুন ও জাম চারা রোপণ করা হয়েছে।",
+    "15-day inspection: 1,152 saplings thriving in moist haor soil; bamboo guards reinforced against cattle.": "১৫ দিন পর পরিদর্শন: হাওরের আর্দ্র মাটিতে ১,১৫২টি চারা সতেজভাবে বেড়ে উঠছে; গবাদিপশু থেকে রক্ষায় বাঁশের বেড়া মজবুত করা হয়েছে।",
+    "30-day inspection: 1,116 saplings (93%) showing vigorous leaf growth and strong stem thickening.": "৩০ দিন পর পরিদর্শন: ১,১১৬টি চারা (৯৩%) নতুন পাতা ও মজবুত কাণ্ডসহ চমৎকার বৃদ্ধি দেখাচ্ছে।",
+    "450 Mango, Jamun, Litchi, Krishnachura, and Bakul saplings planted with tree guards along park walkways.": "প্রথম দিনে উদ্যানের হাঁটার পথের পাশে ট্রি-গার্ডসহ ৪৫০টি আম, জাম, লিচু, কৃষ্ণচূড়া ও বকুল চারা রোপণ করা হয়েছে।",
+    "15-day check: 438 saplings in great health; school green club members watering saplings twice weekly.": "১৫ দিন পর পরিদর্শন: ৪৩৮টি চারা চমৎকার অবস্থায় রয়েছে; স্কুল গ্রিন ক্লাবের সদস্যরা সপ্তাহে দুই দিন পানি দিচ্ছে।",
+    "30-day check: 428 saplings (95%) thriving with lush new leaves and zero fencing damage.": "৩০ দিন পর পরিদর্শন: ৪২৮টি গাছ (৯৫%) নতুন সতেজ পাতায় ভরে উঠেছে এবং সবগুলো ট্রি-গার্ড অক্ষত রয়েছে।",
+    "1,000 Jhao, Coconut, Palm, and Betel Nut saplings planted in staggered windbreak rows.": "প্রথম দিনে ঝড়-প্রতিরোধক সারিতে ১,০০০টি ঝাউ, নারকেল, তাল ও সুপারি চারা রোপণ করা হয়েছে।",
+    "15-day check: 940 saplings standing firm; wind-tilted saplings straightened and mulched.": "১৫ দিন পর পরিদর্শন: ৯৪০টি চারা মজবুতভাবে দাঁড়িয়ে আছে; বাতাসে হেলে পড়া চারাগুলো সোজা করে মালচিং করা হয়েছে।",
+    "30-day check: 900 saplings (90%) deeply rooted and actively growing along the coastal belt.": "৩০ দিন পর পরিদর্শন: ৯০০টি চারা (৯০%) উপকূলীয় বেষ্টনীতে গভীরভাবে শিকড় গেড়ে সতেজভাবে বাড়ছে।",
+    "650 fruit and medicinal saplings planted around the school campus and village roads with student name tags.": "প্রথম দিনে শিক্ষার্থীদের নাম-ট্যাগসহ বিদ্যালয় প্রাঙ্গণ ও গ্রামের রাস্তায় ৬৫০টি ফলজ ও ভেষজ চারা রোপণ করা হয়েছে।",
+    "15-day inspection: 636 saplings sprouting vibrant new leaves on Mango, Jamun, and Litchi trees.": "১৫ দিন পর পরিদর্শন: ৬৩৬টি আম, জাম ও লিচু চারায় নতুন কচি পাতা গজিয়েছে।",
+    "30-day inspection: 624 saplings (96%) growing rapidly with 8–12 inches of height gain under daily student care.": "৩০ দিন পর পরিদর্শন: শিক্ষার্থীদের নিয়মিত পরিচর্যায় ৬২৪টি চারা (৯৬%) ৮–১২ ইঞ্চি নতুন উচ্চতা অর্জন করেছে।"
+  },
+  "defaultCompanies": [
+    {
+      "id": "walton",
+      "name": "Walton Hi-Tech Industries",
+      "nameEn": "Walton Hi-Tech Industries",
+      "sector": "Electronics & Technology",
+      "description": "Supporting greening and climate-resilient afforestation across remote river islands and coastal areas.",
+      "website": "https://waltonbd.com",
+      "brandColor": "#0F766E"
+    },
+    {
+      "id": "grameenphone",
+      "name": "Grameenphone Ltd",
+      "nameEn": "Grameenphone Ltd",
+      "sector": "Telecommunications",
+      "description": "Funding wetland and urban tree plantation drives aimed at reducing carbon emissions.",
+      "website": "https://grameenphone.com",
+      "brandColor": "#0369A1"
+    },
+    {
+      "id": "bkash",
+      "name": "bKash Limited",
+      "nameEn": "bKash Limited",
+      "sector": "Mobile Financial Services",
+      "description": "Financing coastal embankment protection through palm, coconut, and jhao tree plantations.",
+      "website": "https://bkash.com",
+      "brandColor": "#BE185D"
+    },
+    {
+      "id": "square",
+      "name": "Square Pharmaceuticals",
+      "nameEn": "Square Pharmaceuticals",
+      "sector": "Pharmaceuticals & Healthcare",
+      "description": "Preserving medicinal tree species and supporting rural school plantation programs.",
+      "website": "https://squarepharma.com.bd",
+      "brandColor": "#15803D"
+    }
+  ],
+  "defaultSponsorships": [
+    {
+      "id": "walton-kurigram-chilmari-1",
+      "companyId": "walton",
+      "companyName": "Walton Hi-Tech Industries",
+      "companyNameEn": "Walton Hi-Tech Industries",
+      "districtKey": "Kurigram",
+      "districtBn": "কুড়িগ্রাম",
+      "upazila": "চিলমারী",
+      "unionOrWard": "রানীগঞ্জ ইউনিয়ন",
+      "village": "চরপাড়া গ্রাম",
+      "treeCount": 500,
+      "species": [
+        "Mango",
+        "Jamun",
+        "Litchi",
+        "Neem",
+        "Arjun"
+      ],
+      "speciesBreakdown": [
+        {
+          "name": "Mango",
+          "count": 140
+        },
+        {
+          "name": "Jamun",
+          "count": 110
+        },
+        {
+          "name": "Litchi",
+          "count": 90
+        },
+        {
+          "name": "Neem",
+          "count": 90
+        },
+        {
+          "name": "Arjun",
+          "count": 70
+        }
+      ],
+      "plantedDate": "10 Nov 2026",
+      "plantedTime": "10:30 AM",
+      "coordinator": "Md. Rafiqul Islam",
+      "localPartner": "Raniganj Union Parishad & Youth Volunteers",
+      "attendees": "Walton CSR Representative, UP Chairman, Headmaster of Charpara Primary School & 25 Local Volunteers",
+      "survivalRate": 94,
+      "status": "completed",
+      "notes": "Planted 500 fruit and medicinal saplings (Mango, Jamun, Litchi, Neem, Arjun) funded by Walton to prevent riverbank erosion and support char families.",
+      "inspections": [
+        {
+          "id": "day-1",
+          "stage": "Day 1 — Planting Day",
+          "date": "10 Nov 2026",
+          "survivingTrees": 500,
+          "condition": "excellent",
+          "notes": "All 500 Mango, Jamun, Litchi, Neem, and Arjun saplings planted with organic compost, bamboo fencing, and initial watering.",
+          "photoUrl": "preset:0"
+        },
+        {
+          "id": "day-15",
+          "stage": "After 15 Days",
+          "date": "25 Nov 2026",
+          "survivingTrees": 486,
+          "condition": "good",
+          "notes": "15-day inspection: 486 saplings are rooted and sprouting new leaves. 14 saplings near the sandbank needed extra mulching and watering.",
+          "photoUrl": "preset:2"
+        },
+        {
+          "id": "day-30",
+          "stage": "After 30 Days",
+          "date": "10 Dec 2026",
+          "survivingTrees": 470,
+          "condition": "excellent",
+          "notes": "30-day growth inspection: 470 saplings (94%) are thriving with 7–9 inches of new stem growth and healthy green canopy.",
+          "photoUrl": "preset:4"
+        }
+      ]
+    },
+    {
+      "id": "walton-satkhira-shyamnagar-2",
+      "companyId": "walton",
+      "companyName": "Walton Hi-Tech Industries",
+      "companyNameEn": "Walton Hi-Tech Industries",
+      "districtKey": "Satkhira",
+      "districtBn": "সাতক্ষীরা",
+      "upazila": "শ্যামনগর",
+      "unionOrWard": "সদর ইউনিয়ন",
+      "village": "নয়াপাড়া গ্রাম",
+      "treeCount": 800,
+      "species": [
+        "Sundari",
+        "Coconut",
+        "Neem",
+        "Babla"
+      ],
+      "speciesBreakdown": [
+        {
+          "name": "Sundari",
+          "count": 300
+        },
+        {
+          "name": "Coconut",
+          "count": 200
+        },
+        {
+          "name": "Neem",
+          "count": 150
+        },
+        {
+          "name": "Babla",
+          "count": 150
+        }
+      ],
+      "plantedDate": "18 Oct 2026",
+      "plantedTime": "09:30 AM",
+      "coordinator": "Tanvir Ahmed",
+      "localPartner": "Upazila Forest Office",
+      "attendees": "Upazila Forestry Officer, Walton Regional Team, Embankment Protection Committee & Local Residents",
+      "survivalRate": 91,
+      "status": "completed",
+      "notes": "Planted 800 salinity-tolerant saplings in Shyamnagar to strengthen the coastal green belt.",
+      "inspections": [
+        {
+          "id": "day-1",
+          "stage": "Day 1 — Planting Day",
+          "date": "18 Oct 2026",
+          "survivingTrees": 800,
+          "condition": "excellent",
+          "notes": "800 salinity-tolerant saplings planted along the coastal embankment with protective stakes and soil conditioning.",
+          "photoUrl": "preset:1"
+        },
+        {
+          "id": "day-15",
+          "stage": "After 15 Days",
+          "date": "02 Nov 2026",
+          "survivingTrees": 760,
+          "condition": "good",
+          "notes": "15-day check: 760 saplings established strong roots despite coastal wind; freshwater irrigation applied.",
+          "photoUrl": "preset:3"
+        },
+        {
+          "id": "day-30",
+          "stage": "After 30 Days",
+          "date": "17 Nov 2026",
+          "survivingTrees": 728,
+          "condition": "excellent",
+          "notes": "30-day check: 728 saplings (91%) healthy with new shoots; embankment soil binding visibly improved.",
+          "photoUrl": "preset:5"
+        }
+      ]
+    },
+    {
+      "id": "gp-sunamganj-dirai-1",
+      "companyId": "grameenphone",
+      "companyName": "Grameenphone Ltd",
+      "companyNameEn": "Grameenphone Ltd",
+      "districtKey": "Sunamganj",
+      "districtBn": "সুনামগঞ্জ",
+      "upazila": "দিরাই",
+      "unionOrWard": "সদর ইউনিয়ন",
+      "village": "বটতলা গ্রাম",
+      "treeCount": 1200,
+      "species": [
+        "Hijol",
+        "Koroch",
+        "Arjun",
+        "Jamun"
+      ],
+      "speciesBreakdown": [
+        {
+          "name": "Hijol",
+          "count": 450
+        },
+        {
+          "name": "Koroch",
+          "count": 350
+        },
+        {
+          "name": "Arjun",
+          "count": 220
+        },
+        {
+          "name": "Jamun",
+          "count": 180
+        }
+      ],
+      "plantedDate": "25 Sep 2026",
+      "plantedTime": "11:00 AM",
+      "coordinator": "Sumaiya Akter",
+      "localPartner": "Haor Environment Conservation Committee",
+      "attendees": "Grameenphone ESG Team, Haor Conservation Leaders, Local Fishermen Cooperative & Youth Volunteers",
+      "survivalRate": 93,
+      "status": "completed",
+      "notes": "Planted 1,200 Hijol and Koroch trees to protect wetland ecosystems and biodiversity in the haor basin.",
+      "inspections": [
+        {
+          "id": "day-1",
+          "stage": "Day 1 — Planting Day",
+          "date": "25 Sep 2026",
+          "survivingTrees": 1200,
+          "condition": "excellent",
+          "notes": "1,200 wetland-adapted Hijol, Koroch, Arjun, and Jamun saplings planted across the haor kanda.",
+          "photoUrl": "preset:0"
+        },
+        {
+          "id": "day-15",
+          "stage": "After 15 Days",
+          "date": "10 Oct 2026",
+          "survivingTrees": 1152,
+          "condition": "good",
+          "notes": "15-day inspection: 1,152 saplings thriving in moist haor soil; bamboo guards reinforced against cattle.",
+          "photoUrl": "preset:2"
+        },
+        {
+          "id": "day-30",
+          "stage": "After 30 Days",
+          "date": "25 Oct 2026",
+          "survivingTrees": 1116,
+          "condition": "excellent",
+          "notes": "30-day inspection: 1,116 saplings (93%) showing vigorous leaf growth and strong stem thickening.",
+          "photoUrl": "preset:4"
+        }
+      ]
+    },
+    {
+      "id": "gp-sylhet-city-2",
+      "companyId": "grameenphone",
+      "companyName": "Grameenphone Ltd",
+      "companyNameEn": "Grameenphone Ltd",
+      "districtKey": "Sylhet",
+      "districtBn": "সিলেট",
+      "upazila": "সিলেট সিটি কর্পোরেশন",
+      "unionOrWard": "ওয়ার্ড নং ১২",
+      "village": "শাহজালাল উপশহর উদ্যান",
+      "treeCount": 450,
+      "species": [
+        "Mango",
+        "Jamun",
+        "Litchi",
+        "Krishnachura",
+        "Bakul"
+      ],
+      "speciesBreakdown": [
+        {
+          "name": "Mango",
+          "count": 110
+        },
+        {
+          "name": "Jamun",
+          "count": 90
+        },
+        {
+          "name": "Litchi",
+          "count": 80
+        },
+        {
+          "name": "Krishnachura",
+          "count": 90
+        },
+        {
+          "name": "Bakul",
+          "count": 80
+        }
+      ],
+      "plantedDate": "05 Oct 2026",
+      "plantedTime": "10:00 AM",
+      "coordinator": "Nasrin Sultana",
+      "localPartner": "Ward Councillor Office",
+      "attendees": "Ward 12 Councillor, Grameenphone Sylhet Regional Head, School Students & Green Sylhet Volunteers",
+      "survivalRate": 95,
+      "status": "completed",
+      "notes": "Roadside and school campus fruit and shade tree plantation completed under the urban greening program.",
+      "inspections": [
+        {
+          "id": "day-1",
+          "stage": "Day 1 — Planting Day",
+          "date": "05 Oct 2026",
+          "survivingTrees": 450,
+          "condition": "excellent",
+          "notes": "450 Mango, Jamun, Litchi, Krishnachura, and Bakul saplings planted with tree guards along park walkways.",
+          "photoUrl": "preset:1"
+        },
+        {
+          "id": "day-15",
+          "stage": "After 15 Days",
+          "date": "20 Oct 2026",
+          "survivingTrees": 438,
+          "condition": "excellent",
+          "notes": "15-day check: 438 saplings in great health; school green club members watering saplings twice weekly.",
+          "photoUrl": "preset:3"
+        },
+        {
+          "id": "day-30",
+          "stage": "After 30 Days",
+          "date": "04 Nov 2026",
+          "survivingTrees": 428,
+          "condition": "excellent",
+          "notes": "30-day check: 428 saplings (95%) thriving with lush new leaves and zero fencing damage.",
+          "photoUrl": "preset:5"
+        }
+      ]
+    },
+    {
+      "id": "bkash-coxsbazar-teknaf-1",
+      "companyId": "bkash",
+      "companyName": "bKash Limited",
+      "companyNameEn": "bKash Limited",
+      "districtKey": "Cox's Bazar",
+      "districtBn": "কক্সবাজার",
+      "upazila": "টেকনাফ",
+      "unionOrWard": "কালিকাপুর ইউনিয়ন",
+      "village": "আমতলী গ্রাম",
+      "treeCount": 1000,
+      "species": [
+        "Jhao",
+        "Coconut",
+        "Palm",
+        "Betel Nut"
+      ],
+      "speciesBreakdown": [
+        {
+          "name": "Jhao",
+          "count": 400
+        },
+        {
+          "name": "Coconut",
+          "count": 250
+        },
+        {
+          "name": "Palm",
+          "count": 200
+        },
+        {
+          "name": "Betel Nut",
+          "count": 150
+        }
+      ],
+      "plantedDate": "02 Nov 2026",
+      "plantedTime": "09:00 AM",
+      "coordinator": "Abdul Karim",
+      "localPartner": "Coastal Afforestation Volunteers",
+      "attendees": "bKash CSR Delegation, Teknaf Upazila Administration, Red Crescent Youth & Local Community Members",
+      "survivalRate": 90,
+      "status": "completed",
+      "notes": "Planted 1,000 trees to build a cyclone-resilient coastal green shield along Teknaf.",
+      "inspections": [
+        {
+          "id": "day-1",
+          "stage": "Day 1 — Planting Day",
+          "date": "02 Nov 2026",
+          "survivingTrees": 1000,
+          "condition": "excellent",
+          "notes": "1,000 Jhao, Coconut, Palm, and Betel Nut saplings planted in staggered windbreak rows.",
+          "photoUrl": "preset:0"
+        },
+        {
+          "id": "day-15",
+          "stage": "After 15 Days",
+          "date": "17 Nov 2026",
+          "survivingTrees": 940,
+          "condition": "good",
+          "notes": "15-day check: 940 saplings standing firm; wind-tilted saplings straightened and mulched.",
+          "photoUrl": "preset:2"
+        },
+        {
+          "id": "day-30",
+          "stage": "After 30 Days",
+          "date": "02 Dec 2026",
+          "survivingTrees": 900,
+          "condition": "good",
+          "notes": "30-day check: 900 saplings (90%) deeply rooted and actively growing along the coastal belt.",
+          "photoUrl": "preset:4"
+        }
+      ]
+    },
+    {
+      "id": "square-naogaon-mahadebpur-1",
+      "companyId": "square",
+      "companyName": "Square Pharmaceuticals",
+      "companyNameEn": "Square Pharmaceuticals",
+      "districtKey": "Naogaon",
+      "districtBn": "নওগাঁ",
+      "upazila": "মহাদেবপুর",
+      "unionOrWard": "রায়পুর ইউনিয়ন",
+      "village": "মধুপুর গ্রাম",
+      "treeCount": 650,
+      "species": [
+        "Mango",
+        "Jamun",
+        "Litchi",
+        "Neem",
+        "Amloki",
+        "Haritaki"
+      ],
+      "speciesBreakdown": [
+        {
+          "name": "Mango",
+          "count": 150
+        },
+        {
+          "name": "Jamun",
+          "count": 110
+        },
+        {
+          "name": "Litchi",
+          "count": 100
+        },
+        {
+          "name": "Neem",
+          "count": 110
+        },
+        {
+          "name": "Amloki",
+          "count": 90
+        },
+        {
+          "name": "Haritaki",
+          "count": 90
+        }
+      ],
+      "plantedDate": "20 Aug 2026",
+      "plantedTime": "10:15 AM",
+      "coordinator": "Md. Rafiqul Islam",
+      "localPartner": "Local Govt. Primary School",
+      "attendees": "Square Pharma Sustainability Team, School Managing Committee, Teachers, Parents & 60 Students",
+      "survivalRate": 96,
+      "status": "completed",
+      "notes": "Created a fruit and medicinal orchard (Mango, Jamun, Litchi, Neem, Amloki, Haritaki) paired with student care teams.",
+      "inspections": [
+        {
+          "id": "day-1",
+          "stage": "Day 1 — Planting Day",
+          "date": "20 Aug 2026",
+          "survivingTrees": 650,
+          "condition": "excellent",
+          "notes": "650 fruit and medicinal saplings planted around the school campus and village roads with student name tags.",
+          "photoUrl": "preset:1"
+        },
+        {
+          "id": "day-15",
+          "stage": "After 15 Days",
+          "date": "04 Sep 2026",
+          "survivingTrees": 636,
+          "condition": "excellent",
+          "notes": "15-day inspection: 636 saplings sprouting vibrant new leaves on Mango, Jamun, and Litchi trees.",
+          "photoUrl": "preset:3"
+        },
+        {
+          "id": "day-30",
+          "stage": "After 30 Days",
+          "date": "19 Sep 2026",
+          "survivingTrees": 624,
+          "condition": "excellent",
+          "notes": "30-day inspection: 624 saplings (96%) growing rapidly with 8–12 inches of height gain under daily student care.",
+          "photoUrl": "preset:5"
+        }
+      ]
+    }
+  ],
+  "leadershipMessages": [
+    {
+      "name": "Dr. Mahmudul Hasan",
+      "nameBn": "ড. মাহমুদুল হাসান",
+      "role": "Chairman, Sobuj Asha Foundation",
+      "roleBn": "চেয়ারম্যান, সবুজ আশা ফাউন্ডেশন",
+      "initials": "MH",
+      "message": "Every tree is a promise of cleaner air and a safer environment for future generations. Active participation from local communities is our greatest strength.",
+      "messageBn": "প্রতিটি গাছ ভবিষ্যৎ প্রজন্মের জন্য বিশুদ্ধ বাতাস ও নিরাপদ পরিবেশের অঙ্গীকার। স্থানীয় জনগণের স্বতঃস্ফূর্ত অংশগ্রহণই আমাদের সবচেয়ে বড় শক্তি।",
+      "plans": [
+        "Plant 1 million trees by 2030",
+        "Expand to 10 new climate-vulnerable districts",
+        "GPS tagging for every sapling"
+      ],
+      "plansBn": [
+        "২০৩০ সালের মধ্যে ১০ লক্ষ গাছ রোপণ",
+        "জলবায়ু ঝুঁকিপূর্ণ আরও ১০ জেলায় কার্যক্রম বিস্তার",
+        "প্রতিটি চারার জিপিএস ট্যাগিং চালু"
+      ]
+    },
+    {
+      "name": "Selina Rahman",
+      "nameBn": "সেলিনা রহমান",
+      "role": "Chairperson, Green Future Trust (Funding Partner)",
+      "roleBn": "চেয়ারপারসন, গ্রিন ফিউচার ট্রাস্ট (অর্থায়ন অংশীদার)",
+      "initials": "SR",
+      "message": "Transparent reporting and field-level verification earned our trust in this initiative. Our goal is to ensure every contribution directly benefits rural communities.",
+      "messageBn": "স্বচ্ছ প্রতিবেদন ও মাঠপর্যায়ের যাচাই-বাছাই এই উদ্যোগের প্রতি আমাদের আস্থা তৈরি করেছে। আমাদের লক্ষ্য প্রতিটি অনুদান যেন সরাসরি গ্রামীণ জনগোষ্ঠীর উপকারে আসে।",
+      "plans": [
+        "Double annual grant over 3 years",
+        "Fund coastal mangrove belt projects",
+        "Annual independent audit"
+      ],
+      "plansBn": [
+        "৩ বছরে বার্ষিক অনুদান দ্বিগুণ করা",
+        "উপকূলীয় ম্যানগ্রোভ বনাঞ্চল প্রকল্পে অর্থায়ন",
+        "প্রতি বছর স্বাধীন নিরীক্ষা প্রকাশ"
+      ]
+    },
+    {
+      "name": "Md. Rafiqul Islam",
+      "nameBn": "মো. রফিকুল ইসলাম",
+      "role": "Program Director",
+      "roleBn": "প্রোগ্রাম ডিরেক্টর",
+      "initials": "RI",
+      "message": "Planting is just the beginning — three years of dedicated care is what matters most. Our volunteers conduct regular visits to keep survival rates high.",
+      "messageBn": "গাছ লাগানোই শেষ নয় — পরবর্তী তিন বছর নিয়মিত পরিচর্যাই আসল কাজ। আমাদের স্বেচ্ছাসেবকরা নিয়মিত পরিদর্শনের মাধ্যমে চারার বেঁচে থাকার হার উঁচু রাখেন।",
+      "plans": [
+        "Increase sapling survival rate to 95%",
+        "Establish local nurseries in every union"
+      ],
+      "plansBn": [
+        "চারার বেঁচে থাকার হার ৯৫%-এ উন্নীত করা",
+        "প্রতিটি ইউনিয়নে স্থানীয় নার্সারি গড়ে তোলা"
+      ]
+    },
+    {
+      "name": "Nasrin Sultana",
+      "nameBn": "নাসরিন সুলতানা",
+      "role": "Finance & Accounts Officer",
+      "roleBn": "অর্থ ও হিসাব কর্মকর্তা",
+      "initials": "NS",
+      "message": "We publish a clear account of every single taka spent. Donors and local residents can review our project allocations and expenses at any time.",
+      "messageBn": "প্রতিটি টাকার খরচের স্বচ্ছ হিসাব আমরা প্রকাশ করি। দাতা ও স্থানীয় মানুষ যেকোনো সময় প্রকল্পের বরাদ্দ ও ব্যয় যাচাই করতে পারেন।",
+      "plans": [
+        "Monthly online financial reports",
+        "Instant digital donation receipts"
+      ],
+      "plansBn": [
+        "মাসিক অনলাইন আর্থিক প্রতিবেদন প্রকাশ",
+        "তাৎক্ষণিক ডিজিটাল অনুদান রসিদ ব্যবস্থা"
+      ]
+    },
+    {
+      "name": "Tanvir Ahmed",
+      "nameBn": "তানভীর আহমেদ",
+      "role": "Field Coordination Officer",
+      "roleBn": "মাঠ সমন্বয় কর্মকর্তা",
+      "initials": "TA",
+      "message": "We partner directly with schools, mosques, and union parishads so local residents take ownership and care for the trees themselves.",
+      "messageBn": "আমরা স্কুল, মসজিদ ও ইউনিয়ন পরিষদের সাথে সরাসরি কাজ করি, যাতে এলাকার মানুষ নিজেরাই গাছের দায়িত্ব ও যত্ন নেন।",
+      "plans": [
+        "Launch Green Clubs in 500 schools",
+        "Expand women volunteer teams"
+      ],
+      "plansBn": [
+        "৫০০ স্কুলে গ্রিন ক্লাব চালু করা",
+        "নারী স্বেচ্ছাসেবক দল সম্প্রসারণ"
+      ]
+    }
+  ]
+}

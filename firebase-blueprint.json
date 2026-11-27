@@ -1,0 +1,186 @@
+{
+  "entities": {
+    "Company": {
+      "title": "Company",
+      "description": "Corporate CSR sponsor organization funding tree plantation projects.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "nameEn": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "sector": { "type": "string", "maxLength": 80 },
+        "description": { "type": "string", "maxLength": 500 },
+        "website": { "type": "string", "maxLength": 200 },
+        "brandColor": { "type": "string", "maxLength": 20, "pattern": "^#[0-9a-fA-F]{3,8}$" },
+        "createdBy": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "name",
+        "nameEn",
+        "sector",
+        "description",
+        "website",
+        "brandColor",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Sponsorship": {
+      "title": "Sponsorship",
+      "description": "A tree plantation project record linked to a sponsor company and location in Bangladesh.",
+      "type": "object",
+      "properties": {
+        "companyId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_-]+$" },
+        "companyName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "companyNameEn": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "districtKey": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "districtBn": { "type": "string", "maxLength": 60 },
+        "upazila": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "unionOrWard": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "village": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "treeCount": { "type": "integer" },
+        "species": { "type": "array" },
+        "speciesBreakdown": { "type": "array" },
+        "plantedDate": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "plantedTime": { "type": "string", "maxLength": 40 },
+        "coordinator": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "localPartner": { "type": "string", "maxLength": 100 },
+        "attendees": { "type": "string", "maxLength": 400 },
+        "survivalRate": { "type": "number" },
+        "status": { "type": "string", "enum": ["completed", "ongoing", "planned"] },
+        "notes": { "type": "string", "maxLength": 500 },
+        "videoUrl": { "type": "string", "maxLength": 300 },
+        "photoUrls": { "type": "array" },
+        "inspections": { "type": "array" },
+        "createdBy": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "companyId",
+        "companyName",
+        "companyNameEn",
+        "districtKey",
+        "districtBn",
+        "upazila",
+        "unionOrWard",
+        "village",
+        "treeCount",
+        "species",
+        "speciesBreakdown",
+        "plantedDate",
+        "plantedTime",
+        "coordinator",
+        "localPartner",
+        "attendees",
+        "survivalRate",
+        "status",
+        "notes",
+        "videoUrl",
+        "photoUrls",
+        "inspections",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized admin account permitted to manage sponsor companies and plantation records.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "minLength": 3, "maxLength": 150 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "role": { "type": "string", "enum": ["admin"] },
+        "addedBy": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "name", "role", "addedBy", "createdAt"]
+    },
+    "SeedMeta": {
+      "title": "SeedMeta",
+      "description": "Tracks whether starter sponsor and plantation records have been seeded to Firestore.",
+      "type": "object",
+      "properties": {
+        "seeded": { "type": "boolean" },
+        "seededBy": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["seeded", "seededBy", "updatedAt"]
+    },
+    "TrackedTree": {
+      "title": "TrackedTree",
+      "description": "An individually tracked tree record linked to a plantation site, species, verification status, and photos.",
+      "type": "object",
+      "properties": {
+        "sponsorshipId": { "type": "string", "maxLength": 128 },
+        "companyId": { "type": "string", "maxLength": 128 },
+        "companyName": { "type": "string", "maxLength": 120 },
+        "companyNameEn": { "type": "string", "maxLength": 120 },
+        "species": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "plantingDate": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "districtKey": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "districtBn": { "type": "string", "maxLength": 60 },
+        "upazila": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "unionOrWard": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "village": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "status": {
+          "type": "string",
+          "enum": ["alive_verified", "planted_pending", "need_care"]
+        },
+        "lastCheckedDate": { "type": "string", "maxLength": 40 },
+        "notes": { "type": "string", "maxLength": 500 },
+        "photoUrls": { "type": "array" },
+        "updatedAtMs": { "type": "integer" },
+        "createdBy": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "sponsorshipId",
+        "companyId",
+        "companyName",
+        "companyNameEn",
+        "species",
+        "plantingDate",
+        "districtKey",
+        "districtBn",
+        "upazila",
+        "unionOrWard",
+        "village",
+        "status",
+        "lastCheckedDate",
+        "notes",
+        "photoUrls",
+        "updatedAtMs",
+        "createdBy",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/companies/{companyId}": {
+      "schema": { "$ref": "#/entities/Company" },
+      "description": "Publicly readable corporate sponsor companies; admin-only writes."
+    },
+    "/sponsorships/{sponsorshipId}": {
+      "schema": { "$ref": "#/entities/Sponsorship" },
+      "description": "Publicly readable tree plantation project records; admin-only writes."
+    },
+    "/trees/{treeId}": {
+      "schema": { "$ref": "#/entities/TrackedTree" },
+      "description": "Publicly readable individual tracked tree records; admin-only writes."
+    },
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Authorized admin registry containing admin emails; restricted access."
+    },
+    "/meta/{docId}": {
+      "schema": { "$ref": "#/entities/SeedMeta" },
+      "description": "Database seed metadata document (meta/seed)."
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Sobuj Asha Foundation — Bangladesh Tree Plantation Map",
+  "description": "Interactive tree plantation records across districts, upazilas, unions, villages, and city corporation wards in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,255 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isVerified() && (
+        request.auth.token.email == 'MILE483743@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidCompany(data) {
+      return data.keys().hasAll([
+          'name', 'nameEn', 'sector', 'description', 'website', 'brandColor',
+          'createdBy', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'name', 'nameEn', 'sector', 'description', 'website', 'brandColor',
+          'createdBy', 'createdAt', 'updatedAt'
+        ])
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 120
+        && data.nameEn is string && data.nameEn.size() >= 1 && data.nameEn.size() <= 120
+        && data.sector is string && data.sector.size() <= 80
+        && data.description is string && data.description.size() <= 500
+        && data.website is string && data.website.size() <= 200
+        && data.brandColor is string && data.brandColor.size() >= 4 && data.brandColor.size() <= 20
+        && data.brandColor.matches('^#[0-9a-fA-F]{3,8}$')
+        && data.createdBy is string && data.createdBy.size() >= 1 && data.createdBy.size() <= 128
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidSponsorship(data) {
+      return data.keys().hasAll([
+          'companyId', 'companyName', 'companyNameEn', 'districtKey', 'districtBn',
+          'upazila', 'unionOrWard', 'village', 'treeCount', 'species', 'speciesBreakdown',
+          'plantedDate', 'plantedTime', 'coordinator', 'localPartner', 'attendees',
+          'survivalRate', 'status', 'notes', 'videoUrl', 'photoUrls', 'inspections',
+          'createdBy', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'companyId', 'companyName', 'companyNameEn', 'districtKey', 'districtBn',
+          'upazila', 'unionOrWard', 'village', 'treeCount', 'species', 'speciesBreakdown',
+          'plantedDate', 'plantedTime', 'coordinator', 'localPartner', 'attendees',
+          'survivalRate', 'status', 'notes', 'videoUrl', 'photoUrls', 'inspections',
+          'createdBy', 'createdAt', 'updatedAt'
+        ])
+        && isValidId(data.companyId)
+        && data.companyName is string && data.companyName.size() >= 1 && data.companyName.size() <= 120
+        && data.companyNameEn is string && data.companyNameEn.size() >= 1 && data.companyNameEn.size() <= 120
+        && data.districtKey is string && data.districtKey.size() >= 1 && data.districtKey.size() <= 60
+        && data.districtBn is string && data.districtBn.size() <= 60
+        && data.upazila is string && data.upazila.size() >= 1 && data.upazila.size() <= 80
+        && data.unionOrWard is string && data.unionOrWard.size() >= 1 && data.unionOrWard.size() <= 80
+        && data.village is string && data.village.size() >= 1 && data.village.size() <= 100
+        && data.treeCount is int && data.treeCount >= 1 && data.treeCount <= 1000000
+        && data.species is list && data.species.size() >= 1 && data.species.size() <= 20
+        && data.species[0] is string && data.species[0].size() <= 60
+        && data.speciesBreakdown is list && data.speciesBreakdown.size() >= 1 && data.speciesBreakdown.size() <= 20
+        && data.speciesBreakdown[0] is map
+        && data.plantedDate is string && data.plantedDate.size() >= 1 && data.plantedDate.size() <= 40
+        && data.plantedTime is string && data.plantedTime.size() <= 40
+        && data.coordinator is string && data.coordinator.size() >= 1 && data.coordinator.size() <= 80
+        && data.localPartner is string && data.localPartner.size() <= 100
+        && data.attendees is string && data.attendees.size() <= 400
+        && data.survivalRate is number && data.survivalRate >= 0 && data.survivalRate <= 100
+        && data.status is string && data.status in ['completed', 'ongoing', 'planned']
+        && data.notes is string && data.notes.size() <= 500
+        && data.videoUrl is string && data.videoUrl.size() <= 300
+        && data.photoUrls is list && data.photoUrls.size() <= 12
+        && (data.photoUrls.size() == 0 || data.photoUrls[0] is string)
+        && data.inspections is list && data.inspections.size() <= 12
+        && (data.inspections.size() == 0 || data.inspections[0] is map)
+        && data.createdBy is string && data.createdBy.size() >= 1 && data.createdBy.size() <= 128
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidTree(data) {
+      return data.keys().hasAll([
+          'sponsorshipId', 'companyId', 'companyName', 'companyNameEn',
+          'species', 'plantingDate', 'districtKey', 'districtBn',
+          'upazila', 'unionOrWard', 'village', 'status', 'lastCheckedDate',
+          'notes', 'photoUrls', 'updatedAtMs', 'createdBy', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'sponsorshipId', 'companyId', 'companyName', 'companyNameEn',
+          'species', 'plantingDate', 'districtKey', 'districtBn',
+          'upazila', 'unionOrWard', 'village', 'status', 'lastCheckedDate',
+          'notes', 'photoUrls', 'updatedAtMs', 'createdBy', 'createdAt', 'updatedAt'
+        ])
+        && data.sponsorshipId is string && data.sponsorshipId.size() <= 128
+        && data.companyId is string && data.companyId.size() <= 128
+        && data.companyName is string && data.companyName.size() <= 120
+        && data.companyNameEn is string && data.companyNameEn.size() <= 120
+        && data.species is string && data.species.size() >= 1 && data.species.size() <= 60
+        && data.plantingDate is string && data.plantingDate.size() >= 1 && data.plantingDate.size() <= 40
+        && data.districtKey is string && data.districtKey.size() >= 1 && data.districtKey.size() <= 60
+        && data.districtBn is string && data.districtBn.size() <= 60
+        && data.upazila is string && data.upazila.size() >= 1 && data.upazila.size() <= 80
+        && data.unionOrWard is string && data.unionOrWard.size() >= 1 && data.unionOrWard.size() <= 80
+        && data.village is string && data.village.size() >= 1 && data.village.size() <= 100
+        && data.status is string && data.status in ['alive_verified', 'planted_pending', 'need_care']
+        && data.lastCheckedDate is string && data.lastCheckedDate.size() <= 40
+        && data.notes is string && data.notes.size() <= 500
+        && data.photoUrls is list && data.photoUrls.size() >= 1 && data.photoUrls.size() <= 8
+        && data.photoUrls[0] is string && data.photoUrls[0].size() <= 300
+        && data.updatedAtMs is int && data.updatedAtMs >= 0
+        && data.createdBy is string && data.createdBy.size() >= 1 && data.createdBy.size() <= 128
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAdmin(data) {
+      return data.keys().hasAll(['email', 'name', 'role', 'addedBy', 'createdAt'])
+        && data.keys().hasOnly(['email', 'name', 'role', 'addedBy', 'createdAt'])
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 150
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 100
+        && data.role is string && data.role == 'admin'
+        && data.addedBy is string && data.addedBy.size() >= 1 && data.addedBy.size() <= 128
+        && data.createdAt is timestamp;
+    }
+
+    function isValidSeedMeta(data) {
+      return data.keys().hasAll(['seeded', 'seededBy', 'updatedAt'])
+        && data.keys().hasOnly(['seeded', 'seededBy', 'updatedAt'])
+        && data.seeded is bool
+        && data.seededBy is string && data.seededBy.size() >= 1 && data.seededBy.size() <= 128
+        && data.updatedAt is timestamp;
+    }
+
+    match /companies/{companyId} {
+      allow get: if isValidId(companyId);
+      allow list: if true;
+      allow create: if isValidId(companyId)
+        && isAdmin()
+        && isValidCompany(incoming())
+        && incoming().createdBy == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(companyId)
+        && isAdmin()
+        && isValidCompany(incoming())
+        && incoming().createdBy == existing().createdBy
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name', 'nameEn', 'sector', 'description', 'website', 'brandColor', 'updatedAt'
+        ]);
+      allow delete: if isValidId(companyId) && isAdmin();
+    }
+
+    match /sponsorships/{sponsorshipId} {
+      allow get: if isValidId(sponsorshipId);
+      allow list: if true;
+      allow create: if isValidId(sponsorshipId)
+        && isAdmin()
+        && isValidSponsorship(incoming())
+        && incoming().createdBy == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && existsAfter(/databases/$(database)/documents/companies/$(incoming().companyId));
+      allow update: if isValidId(sponsorshipId)
+        && isAdmin()
+        && isValidSponsorship(incoming())
+        && incoming().createdBy == existing().createdBy
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && exists(/databases/$(database)/documents/companies/$(incoming().companyId))
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'companyId', 'companyName', 'companyNameEn', 'districtKey', 'districtBn',
+          'upazila', 'unionOrWard', 'village', 'treeCount', 'species', 'speciesBreakdown',
+          'plantedDate', 'plantedTime', 'coordinator', 'localPartner', 'attendees',
+          'survivalRate', 'status', 'notes', 'videoUrl', 'photoUrls', 'inspections', 'updatedAt'
+        ]);
+      allow delete: if isValidId(sponsorshipId) && isAdmin();
+    }
+
+    match /trees/{treeId} {
+      allow get: if isValidId(treeId);
+      allow list: if true;
+      allow create: if isValidId(treeId)
+        && isAdmin()
+        && isValidTree(incoming())
+        && incoming().createdBy == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(treeId)
+        && isAdmin()
+        && isValidTree(incoming())
+        && incoming().createdBy == existing().createdBy
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'sponsorshipId', 'companyId', 'companyName', 'companyNameEn',
+          'species', 'plantingDate', 'districtKey', 'districtBn',
+          'upazila', 'unionOrWard', 'village', 'status', 'lastCheckedDate',
+          'notes', 'photoUrls', 'updatedAtMs', 'updatedAt'
+        ]);
+      allow delete: if isValidId(treeId) && isAdmin();
+    }
+
+    match /admins/{adminUid} {
+      allow get: if isValidId(adminUid) && isVerified() && (request.auth.uid == adminUid || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(adminUid)
+        && isAdmin()
+        && isValidAdmin(incoming())
+        && incoming().addedBy == request.auth.uid
+        && incoming().createdAt == request.time;
+      allow update: if false;
+      allow delete: if isValidId(adminUid) && isAdmin() && adminUid != request.auth.uid;
+    }
+
+    match /meta/{docId} {
+      allow get: if docId == 'seed';
+      allow list: if false;
+      allow create, update: if docId == 'seed'
+        && isAdmin()
+        && isValidSeedMeta(incoming())
+        && incoming().seededBy == request.auth.uid
+        && incoming().updatedAt == request.time;
+      allow delete: if false;
+    }
+
+    match /test/connection {
+      allow get: if true;
+      allow list, write: if false;
+    }
+  }
+}

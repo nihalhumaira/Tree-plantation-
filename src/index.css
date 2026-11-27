@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Bengali", "Hind Siliguri", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Newsreader", "Noto Sans Bengali", "Hind Siliguri", Georgia, serif;
+  --font-num: "Plus Jakarta Sans", "Noto Sans Bengali", "Hind Siliguri", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-map: var(--map);
+  --color-map-hover: var(--map-hover);
+  --color-highlight: var(--highlight);
+  --color-city: var(--city);
+  --color-city-strong: var(--city-strong);
+  --color-highlight-strong: var(--highlight-strong);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.625rem;
+  --shadow-soft-v: 0 1px 2px oklch(24% 0.04 160 / 0.05), 0 6px 20px -8px oklch(24% 0.04 160 / 0.12);
+  --background: oklch(97.8% 0.01 95);
+  --foreground: oklch(22% 0.04 160);
+  --map: oklch(90.5% 0.015 92);
+  --map-hover: oklch(83.5% 0.025 92);
+  --highlight: oklch(58% 0.145 148);
+  --city: oklch(56% 0.1 210);
+  --city-strong: oklch(46% 0.1 212);
+  --highlight-strong: oklch(46% 0.13 152);
+  --card: oklch(100% 0 0);
+  --card-foreground: oklch(12.9% 0.042 264.695);
+  --popover: oklch(100% 0 0);
+  --popover-foreground: oklch(12.9% 0.042 264.695);
+  --primary: oklch(44% 0.115 158);
+  --primary-foreground: oklch(98.5% 0.008 95);
+  --secondary: oklch(93% 0.035 150);
+  --secondary-foreground: oklch(32% 0.09 158);
+  --muted: oklch(95% 0.01 95);
+  --muted-foreground: oklch(45% 0.03 160);
+  --accent: oklch(95% 0.015 150);
+  --accent-foreground: oklch(22% 0.04 160);
+  --destructive: oklch(57.7% 0.245 27.325);
+  --destructive-foreground: oklch(98.4% 0.003 247.858);
+  --border: oklch(88.5% 0.015 120);
+  --input: oklch(88% 0.015 120);
+  --ring: oklch(44% 0.115 158);
+}
+
+html[lang="bn"] {
+  --font-sans: "Noto Sans Bengali", "Plus Jakarta Sans", "Hind Siliguri", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-num: "Noto Sans Bengali", "Plus Jakarta Sans", "Hind Siliguri", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@utility font-num {
+  font-family: var(--font-num);
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+  letter-spacing: 0.01em;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html,
+  body {
+    min-height: 100%;
+    overflow-x: hidden;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-variant-numeric: lining-nums;
+    font-feature-settings: "lnum" 1;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    margin: 0;
+    padding: 0;
+  }
+  input,
+  select,
+  textarea,
+  button {
+    font-family: inherit;
+    font-variant-numeric: tabular-nums lining-nums;
+    font-feature-settings: "tnum" 1, "lnum" 1;
+  }
+  input[type="date"],
+  input[type="number"] {
+    font-family: var(--font-num);
+    font-variant-numeric: tabular-nums lining-nums;
+    font-feature-settings: "tnum" 1, "lnum" 1;
+    letter-spacing: 0.01em;
+    line-height: 1.4;
+  }
+  input[type="date"] {
+    min-width: 8.5rem;
+  }
+  input[type="date"]::-webkit-datetime-edit,
+  input[type="date"]::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  table {
+    font-variant-numeric: tabular-nums lining-nums;
+    font-feature-settings: "tnum" 1, "lnum" 1;
+  }
+  ::selection {
+    color: var(--color-foreground);
+    background-color: oklch(44% 0.115 158 / 0.18);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+  .font-display {
+    font-family: var(--font-display);
+    font-variant-numeric: lining-nums tabular-nums;
+    font-feature-settings: "lnum" 1, "tnum" 1;
+  }
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    font-feature-settings: "tnum" 1, "lnum" 1, "zero" 1;
+    letter-spacing: 0.02em;
+  }
+}
+
+.atlas-grid {
+  background-image: radial-gradient(oklch(44% 0.115 158 / 0.11) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.shadow-soft {
+  --tw-shadow: var(--shadow-soft-v);
+  box-shadow: var(--tw-shadow);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: oklch(45% 0.03 160 / 0.22);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(45% 0.03 160 / 0.4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
